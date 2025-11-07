@@ -1,0 +1,65 @@
+This is BibTeX, Version 0.99d
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: sbc-template-latex-artigo.aux
+Reallocating 'name_of_file' (item size: 1) to 4 items.
+The style file: sbc.bst
+Reallocating 'name_of_file' (item size: 1) to 12 items.
+Database file #1: referencias.bib
+Warning--empty journal in vintetres
+Warning--empty journal in vinteum
+Warning--empty journal in nove
+Warning--empty journal in dez
+Warning--empty journal in dois
+Warning--empty journal in doze
+Warning--empty journal in oito
+Warning--empty journal in quinze
+Warning--empty journal in dezesseis
+Warning--empty journal in dezoito
+Warning--empty journal in tres
+Warning--empty journal in vintedois
+Warning--empty journal in dezessete
+Warning--empty journal in quatro
+Warning--empty journal in catorze
+Warning--empty journal in cinco
+You've used 24 entries,
+            1935 wiz_defined-function locations,
+            584 strings with 8874 characters,
+and the built_in function-call counts, 10027 in all, are:
+= -- 896
+> -- 637
+< -- 7
++ -- 230
+- -- 226
+* -- 874
+:= -- 1822
+add.period$ -- 62
+call.type$ -- 24
+change.case$ -- 233
+chr.to.int$ -- 24
+cite$ -- 40
+duplicate$ -- 358
+empty$ -- 540
+format.name$ -- 256
+if$ -- 1878
+int.to.chr$ -- 1
+int.to.str$ -- 0
+missing$ -- 23
+newline$ -- 113
+num.names$ -- 72
+pop$ -- 249
+preamble$ -- 1
+purify$ -- 233
+quote$ -- 0
+skip$ -- 301
+stack$ -- 0
+substring$ -- 383
+swap$ -- 47
+text.length$ -- 4
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 144
+warning$ -- 16
+while$ -- 57
+width$ -- 0
+write$ -- 276
+(There were 16 warnings)

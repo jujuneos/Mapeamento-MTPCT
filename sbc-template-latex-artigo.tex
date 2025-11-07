@@ -1,0 +1,339 @@
+\documentclass[12pt]{article}
+
+\usepackage{sbc-template}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage[brazil]{babel} 
+\usepackage[utf8]{inputenc}
+\usepackage{booktabs}
+\usepackage[pdftex]{hyperref}
+\usepackage{indentfirst}
+\usepackage{float}
+\usepackage{tabularx}
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+
+     
+\sloppy
+
+\title{Avaliação Experimental de Modelos de Aprendizado de Máquina para Geração Automatizada de Testes Unitários: Um Mapeamento Sistemático}
+
+\author{Luiz Carlos da Conceição Júnior,\\Methanias Colaço Rodrigues Júnior,\\Gilton José Ferreira da Silva} 
+
+\address{Programa de Pós Graduação em Ciência da Computação (PROCC)
+\\Universidade Federal de Sergipe (UFS)\\
+  Av. Marechal Rondon, s/n -- Jardim Rosa Elze -- CEP 49100-000 \\São Cristóvão -- SE -- Brasil
+  \email{luiz.conceicao@dcomp.ufs.br, mjrse@hotmail.com, gilton@dcomp.ufs.br}
+}
+
+\begin{document} 
+
+\maketitle
+
+\begin{abstract}
+\textbf {Context:} Unit testing is a crucial part of software development, but it is often neglected by developers. In this context, Large Language Models (LLMs) emerge as powerful allies to assist in the task of creating tests.  \textbf {Objective:} This work aims to perform a systematic literature mapping to investigate whether there are LLMs focused on the automated generation of unit tests. \textbf {Method:} Searches were conducted in five databases, inclusion and exclusion criteria were applied, and 21 studies were selected. Three research questions were formulated, and the answers were obtained from the selected studies. \textbf {Results:} The results showed that most companies work with the creation of unit tests, but do not have professionals focused on this task. Furthermore, only one LLM focused on the creation of unit tests was found. \textbf {Conclusions:} The study concludes that despite the assistance that LLMs provide to developers, there are still few specifically focused on unit testing, which makes developers dependent on elaborate prompts.
+\end{abstract}
+     
+\begin{resumo} 
+  \textbf{Contexto:} Testes unitários são uma parte crucial do desenvolvimento de software, mas muitas vezes são negligenciados por desenvolvedores. Nesse contexto, os Modelos de Linguagem em Larga Escala (LLMs) surgem como poderosos aliados para auxiliar na tarefa da criação de testes. \textbf{Objetivo:} Este trabalho tem como objetivo realizar um mapeamento sistemático da literatura para investigar se existem LLMs focados na geração automatizada de testes unitários. \textbf{Método:} Foram feitas buscas em cinco bases de dados, aplicados os critérios de inclusão e exclusão, e selecionados 21 estudos. Foram elaboradas três questões de pesquisa e as respostas foram obtidas a partir dos estudos selecionados. \textbf{Resultados:} Os resultados mostraram que a maioria das empresas trabalha com a criação de testes unitários, mas não têm profissionais focados nessa tarefa. Além disso, apenas um LLM focado na criação de testes unitários foi encontrado. \textbf{Conclusões:} O estudo conclui que apesar do auxílio que os LLMs promovem para desenvolvedores, ainda há poucos focados especificamente em testes unitários, o que torna os desenvolvedores dependentes de prompts elaborados.
+\end{resumo}
+
+\section{Introdução} \label{sec:introducao}
+
+A elaboração de testes unitários é uma parte importante do processo de desenvolvimento de software, mas a elaboração de testes de alta qualidade é difícil e demanda tempo \cite{teste1}. Hoje em dia, a maioria das empresas de software procura por desenvolvedores que saibam trabalhar com testes unitários, mesmo que no dia a dia eles acabem sendo negligenciados. A execução desses testes ajuda o desenvolvedor a prever possíveis falhas e \textit{bugs} no sistema, simulando os diferentes cenários que podem ocorrer em ambiente de produção \cite{teste2}.
+
+Em decorrência de alguns fatores como prazos de entrega apertados, falta de conhecimento dos desenvolvedores ou simplesmente falta de interesse em dedicar tempo a essa tarefa, o desenvolvimento de testes unitários pode ser escanteado ou não ser um objeto de preocupação dentro do ambiente de trabalho.
+
+Nesse contexto, os Modelos de Linguagem de Grande Escala (LLMs) surgem como um auxílio para a criação dos testes. Alguns modelos como o ChatGPT e o GitHub Copilot já são amplamente utilizados para auxiliar na geração de casos de teste, mas os códigos nem sempre abrangem todas as possibilidades que podem ocorrer em ambiente de produção. 
+
+O objetivo desse trabalho é fazer um mapeamento da literatura na área para avaliar as soluções que estão sendo estudadas em relação à geração de casos de testes unitários por LLMs.
+
+Além desta seção de introdução, este artigo está dividido da seguinte forma: a seção 2 apresenta a metodologia utilizada; a seção 3 mostra os resultados obtidos e propõe uma discussão acerca dos resultados; a seção 4 apresenta as ameaças à validade da pesquisa; a seção 5 dá sugestões de trabalhos futuros e a seção 6 conclui o artigo com algumas considerações finais.
+
+\section{Metodologia}\label{sec:metodo}
+
+Para a realização desse estudo, utilizou-se como metodologia o mapeamento sistemático, para uma visão geral dos estudos e dos resultados \cite{barbara}. Foi utilizado o protocolo PICOC (\textit{Population, Intervention, Comparison, Outcome, Context}), variação do PICO, proposto por Kitchenham e Charters (2007), conforme a Tabela \ref{picoc}.
+
+\begin{table}[ht]
+\centering
+\caption{Critérios do PICOC}
+\label{picoc}
+\begin{tabular}{|c|c|}
+\hline
+\textbf{\textit{Population}} & Desenvolvimento de testes unitários \\ \hline
+\begin{tabular}[c]{@{}c@{}}\textbf{\textit{Intervention}}\end{tabular} & \textit{Large Language Models}, inteligência artificial \\ \hline
+\textbf{\textit{Comparison}} & Testes implementados manualmente \\ \hline
+\textbf{\textit{Outcome}} & Testes gerados pelos LLMs, qualidade dos testes \\ \hline
+\textbf{\textit{Context}} & Ambientes de desenvolvimento de software \\ \hline
+\end{tabular}
+\end{table}
+
+Para organização do mapeamento, foi utilizado o Parsifal (\url{https://www.parsif.al}), uma ferramenta online para revisões e mapeamentos sistemáticos focada em Engenharia de Software.
+
+O mapeamento segue as seguintes etapas em sua execução:
+\\
+\begin{enumerate}
+    \item Definição das questões de pesquisa;
+    \item Definição dos termos de busca;
+    \item Definição dos critérios de inclusão e exclusão;
+    \item Forma de extração dos dados;
+    \item Trabalhos selecionados;
+    \item Resumo dos trabalhos.
+\end{enumerate}
+
+\subsection{Questões de pesquisa}
+
+Para conduzir o processo deste trabalho, foram definidas as seguintes questões de pesquisa:
+
+\begin{enumerate}
+  \item As empresas de tecnologia têm profissionais focados especificamente em testes unitários?
+  \item Existem LLMs treinados para a criação de casos de testes unitários?
+  \item Quais as limitações encontradas nas tecnologias usadas atualmente?
+\end{enumerate}
+
+\subsection{Termos de busca}
+
+Foram realizadas buscas nas seguintes bases de pesquisa:
+
+\begin{itemize}
+  \item Scopus (\url{http://www.scopus.com});
+  \item IEEE Xplore Digital Library	(\url{http://ieeexplore.ieee.org});
+  \item Web of Science (\url{https://www.webofknowledge.com});
+  \item Science Direct (\url{http://www.sciencedirect.com});
+  \item ACM Digital Library	(\url{http://portal.acm.org});
+  \item Springer Link	(\url{http://link.springer.com}).
+  \end{itemize}
+  
+Na Tabela \ref{palavraschave} são apresentadas as Palavras-Chave utilizadas utilizadas para formar a \textit{string} de busca.
+
+\begin{table}[H]
+\centering
+\caption{Palavras-chave utilizadas na pesquisa}
+\label{palavraschave}
+\begin{tabular}{|c|c|}
+\hline
+\textbf{Palavras-chave} & \textbf{Sinônimos em inglês}                                                                                                                                 \\ \hline
+testes unitários        & \textit{unit test, unit tests}                                                                                                                               \\ \hline
+inteligência artificial & \textit{artificial intelligence, large language models, machine learning}                                                                                    \\ \hline
+automação de testes     & \textit{\begin{tabular}[c]{@{}c@{}}automated test generation, AI-generated tests, test case\\ generation, test synthesis, generated test cases\end{tabular}} \\ \hline
+\end{tabular}
+\end{table}
+
+Na Tabela \ref{string} é apresentada a \textit{string} utilizada para a busca. A mesma \textit{string} foi utilizada nas cinco bases selecionadas.
+
+\begin{table}[H]
+\centering
+\caption{ \textit{String} utilizada para realizar as buscas nas bases}
+\label{string}
+\begin{tabular}{|l|}
+\hline
+\textbf{\begin{tabular}{cc}("unit test" OR "unit tests") AND ("artificial intelligence" OR "large language\\ models" OR "machine learning") AND ("automated test generation" OR\\ "AI-generated tests" OR "test case generation" OR "test synthesis" OR\\ "generated test cases")\end{tabular}} \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Critérios de inclusão e exclusão}
+
+Para inclusão de trabalhos nesta pesquisa, foram definidos os seguintes critérios:
+
+\begin{enumerate}
+  \item Artigos disponíveis na íntegra;
+  \item Artigos em inglês ou português;
+  \item Artigos publicados a partir de 2018;
+  \item Artigos que discutam a qualidade de casos de teste gerados por inteligência artificial;
+\end{enumerate}
+
+Para exclusão de artigos desta pesquisa, foram definidos os critérios a seguir:
+
+\begin{enumerate}
+  \item Artigos de opinião, blogs ou tutoriais não acadêmicos;
+  \item Artigos não disponíveis completamente;
+  \item Artigos que não apresentam LLMs ou não abordam testes unitários;
+  \item Trabalhos de conclusão de curso ou dissertações de mestrado;
+  \item Trabalhos sem resultado claro ou sem detalhamento da metodologia.
+\end{enumerate}
+
+\subsection{Forma de extração dos dados}
+
+Para obter os dados necessários para o mapeamento, foram incluídos alguns tópicos organizados no Parsifal. A identificação dos artigos foi feita a partir do título, autores, ano e fonte.
+
+A partir disso, foram estabelecidos os seguintes tópicos de interesse. 
+
+\begin{enumerate}
+  \item Objetivo do estudo;
+  \item Contexto em que foi aplicado;
+  \item Se o estudo menciona profissionais dedicados a testes unitários;
+  \item Se o estudo menciona o uso de LLMs ou IA generativa;
+  \item Limitações técnicas observadas;
+  \item Principais contribuições;
+  \item Ameaças à validade.
+\end{enumerate}
+
+\subsection{Trabalhos selecionados}
+
+A \textit{string} de busca foi utilizada nas bases selecionadas. Na ACM Digital Library foram obtidos 224 resultados; a IEEE Explore retornou 8 resultados; na SCOPUS (Elsevier) foram retornados 30 resultados; e na Web of Science foram obtidos 12 resultados. No total, foram encontrados 274 artigos. As bases ScienceDirect e SpringerLink não retornaram nenhum resultado para a \textit{string} utilizada.
+
+A Figura \ref{fig:prisma} apresenta um fluxograma PRISMA representando o processo de seleção dos estudos.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=12cm]{images/prisma.png}
+\caption{Processo de seleção dos estudos}
+\label{fig:prisma}
+\end{figure}
+
+A Figura \ref{fig:artigos_por_base} mostra um gráfico com a porcentagem de artigos por base.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=12cm]{images/artigos_por_base.png}
+\caption{Gráfico de artigos encontrados por base}
+\label{fig:artigos_por_base}
+\end{figure}
+
+A Figura \ref{fig:artigos_por_ano} mostra uma comparação da quantidade de artigos por ano.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=12cm]{images/artigos_por_ano.png}
+\caption{Quantidade de artigos por ano}
+\label{fig:artigos_por_ano}
+\end{figure}
+
+Nos 274 resultados obtidos, foram aplicados os critérios de inclusão e exclusão e utilizados os tópicos de interesse para encontrar os assuntos buscados por este mapeamento, totalizando em 21 artigos. A tabela \ref{trabalhos} mostra os trabalhos selecionados:
+
+\begin{table}[H]
+\centering
+\caption{Trabalhos selecionados}
+\label{trabalhos}
+\small
+\begin{tabularx}{\textwidth}{|Y|c|}
+\hline
+\textbf{Título} & \textbf{Autores e ano}    \\ \hline
+\textit{A Large-Scale Empirical Study on Fine-Tuning Large Language Models for Unit Testing}                                & \cite{um}            \\ \hline
+\textit{AI-Powered Multi-Agent Framework for Automated Unit Test Case Generation: Enhancing Software Quality through LLM’s} & \cite{dois}                 \\ \hline
+\textit{An Empirical Study on How Large Language Models Impact Software Testing Learning}                                   & \cite{tres}                 \\ \hline
+\textit{Automating a Complete Software Test Process Using LLMs: An Automotive Case Study}                                   & \cite{quatro}                 \\ \hline
+\textit{Can Generative AI Produce Test Cases? An Experience from the Automotive Domain}                                     & \cite{cinco}                 \\ \hline
+\textit{Code-Aware Prompting: A Study of Coverage-Guided Test Generation in Regression Setting using LLM}                   & \cite{seis}                 \\ \hline
+\textit{Cypress Copilot: Development of an AI Assistant for Boosting Productivity and Transforming Web Application Testing} & \cite{sete}                 \\ \hline
+\textit{Do Automatic Test Generation Tools Generate Flaky Tests?}                                                           & \cite{oito}                 \\ \hline
+\textit{Effective test generation using pre-trained Large Language Models and mutation testing}                             & \cite{nove}                 \\ \hline
+\textit{Empowering Educators: Towards a GPT-Based Approach to Automate Unit Test Generation}                                & \cite{dez}                 \\ \hline
+\textit{Evaluating and Improving ChatGPT for Unit Test Generation}                                                          & \cite{onze}                 \\ \hline
+\textit{Evaluating the Effectiveness of Large Language Models in Automated Unit Test Generation}                            & \cite{doze}                 \\ \hline
+\textit{HITS: High-coverage LLM-based Unit Test Generation via Method Slicing}                                              & \cite{catorze}                 \\ \hline
+\textit{Investigating Explainability of Generative AI for Code through Scenario-based Design}                               & \cite{quinze}                 \\ \hline
+\textit{LlamaRestTest: Effective REST API Testing with Small Language Models}                                               & \cite{dezesseis}                 \\ \hline
+\textit{LLMs and Prompting for Unit Test Generation: A Large-Scale Evaluation}                                              & \cite{dezessete}                 \\ \hline
+\textit{Pynguin: Automated Unit Test Generation for Python}                                                                 & \cite{dezoito}                 \\ \hline
+\textit{Reinforcement Learning from Automatic Feedback for High-Quality Unit Test Generation}                               & \cite{vinte}                 \\ \hline
+\textit{Software Testing Effort Estimation and Related Problems: A Systematic Literature Review}                            & \cite{vinteum}                 \\ \hline
+\textit{Test Intention Guided LLM-based Unit Test Generation}                                                               & \cite{vintedois}                 \\ \hline
+\textit{Unit Test Generation using Generative AI: A Comparative Performance Analysis of Autogeneration Tools}               & \cite{vintetres}                 \\ \hline
+\end{tabularx}
+\end{table}
+
+\subsection{Resumo dos trabalhos escolhidos}
+
+Esta seção resume brevemente cada trabalho selecionado na pesquisa.
+
+O trabalho de \cite{um} apresenta um estudo empírico em larga escala sobre 37 modelos de \textit{machine learning} treinados para gerar testes unitários, fazendo uma comparação entre os testes gerados e as abordagens tradicionais.
+
+O trabalho de \cite{dois} faz um estudo empírico acerca da eficiência de modelos de \textit{machine learning} para a automatização de testes unitários sem a necessidade de análise manual posterior.
+
+O artigo de \cite{tres} investiga como estudantes aprendem e praticam novos conceitos de teste de software quando auxiliados por um popular modelo de \textit{machine learning}.
+
+A publicação de \cite{quatro} apresenta um sistema desenhado para testes automatizados em \textit{Application Programming Interfaces} (APIs) instaladas em veículos automotivos.
+
+O estudo de \cite{cinco} também explora a automatização de testes unitários em veículos, em colaboração com uma companhia do ramo, para avaliar sua eficiência.
+
+O trabalho de \cite{seis} apresenta o SymPrompt, uma estratégia de criação de prompts para gerar casos de testes em LLMs.
+
+O artigo de \cite{sete} propõe uma nova abordagem que utiliza LLMs e uma nova técnica de prompt para automatizar geração de código para testes de aplicações web.
+
+O estudo de \cite{oito} investiga se ferramentas de geração automática de testes geram testes escamosos e como eles diferem de testes escritos por desenvolvedores.
+
+O trabalho de \cite{nove} apresenta o MuTAP, ferramenta para melhorar a efetividade de casos de teste gerados por LLMs em termos de descobrimento de bugs.
+
+A publicação de \cite{dez} introduz uma ferramenta baseada em GPT para automatizar a geração de testes unitários para exercícios customizados.
+
+O estudo de \cite{onze} avalia a capacidade do ChatGPT de gerar testes unitários, conduzindo uma análise quantitativa e um estudo de usuário para investigar sistematicamente a qualidade dos testes.
+
+O trabalho de \cite{doze} avalia a efetividade de quatro proeminentes LLMs, GPT-4, Claude 3.5, Command-R-08-2024 e Llama 3.1, na geração de casos de testes unitários.
+
+O artigo de \cite{catorze} propõe uma abordagem de geração de testes por Inteligência Artificial dividindo os métodos em partes e pedindo aos LLMs para gerarem os testes de cada parte separadamente.
+
+A publicação de \cite{quinze} estuda a explicabilidade dos usuários ao utilizarem IA Generativa em três casos de uso de engenharia de software: linguagem natural para código, tradução de código, e preenchimento automático de código.
+
+O trabalho de \cite{dezesseis} apresenta o LlamaRestTest, uma abordagem que utiliza dois LLMs para gerar testes realistas e cobrir dependências durante o processo de testes por meio de respostas do servidor.
+
+O estudo de \cite{dezessete} avalia quatro LLMs e cinco técnicas de engenharia de prompt para a geração de testes unitários.
+
+O artigo de \cite{dezoito} apresenta o Pynguin, um framework de geração de testes para Python.
+
+A publicação de \cite{vinte} propõe o modelo RLSQM, que utiliza aprendizado reforçado para gerar testes unitários de alta qualidade, baseados em análise de métricas de qualidade.
+
+O trabalho de \cite{vinteum} faz uma revisão da literatura para encontrar estudos com foco em estimativa de esforço de testes.
+
+O artigo de \cite{vintedois} propõe a abordagem IntUT, que utiliza intenções de teste explícitas para guiar LLMs na geração de casos de teste.
+
+Por fim, o estudo de \cite{vintetres} investiga de forma experimental a efetividade de LLMs como o ChatGPT para a geração de scripts de teste para programas em Python, e como os casos gerados se comparam com outro gerador de testes (Pynguin).
+
+\section{Resultados} \label{sec:resultados_discussao}
+
+Para a inclusão de todos os artigos selecionados, foi adotada uma estratégia de leitura do resumo, resultados obtidos e conclusões. A partir dessa leitura, verificou-se se as perguntas formuladas na metodologia foram respondidas. As respostas obtidas para cada pergunta estão divididas nas próximas subseções.
+
+\subsection{As empresas de tecnologia têm profissionais focados especificamente em testes unitários?}
+
+Entre os estudos selecionados, 15 abordam profissionais que trabalham com testes unitários. Contudo, nenhum deles menciona empresas que contratam profissionais focados exclusivamente em testes unitários. Na maioria dos ambientes corporativos, os desenvolvedores precisam utilizar seu tempo tanto para a implementação das features quanto para o desenvolvimento dos testes.
+
+\subsection{Existem LLMs treinados para a criação de casos de testes unitários?}
+
+Entre os artigos estudados no mapeamento, dezenove abordam a geração automatizada de casos de testes unitários por LLMs. Apenas o artigo de \cite{dezoito} aborda um framework feito especificamente para a geração de testes unitários para programas em Python. O restante dos artigos fala sobre o uso de LLMs para a geração de testes, mas são LLMs comuns, como o ChatGPT e o Claude. Nesses casos, a qualidade dos testes depende da qualidade do prompt utilizado e da legibilidade do código a ser testado.
+
+Alguns também citam abordagens para melhorar a geração de casos de teste em LLMs comuns. Essas abordagens incluem melhorias nos prompts, aprendizado reforçado e técnicas de testes explícitos.
+
+\subsection{Quais as limitações encontradas nas tecnologias usadas atualmente?}
+
+A principal limitação encontrada nos estudos mapeados se refere a linguagens de programação. A maioria dos artigos foca em uma única linguagem, o que dificulta a generalização do estudo. Apenas o artigo de \cite{oito} faz um estudo utilizando projetos em Python e Java. O restante utiliza Python, Java, JavaScript ou C\#.
+
+O gráfico da Figura \ref{fig:grafico_linguagens} mostra cada uma das linguagens e a quantidade de artigos do mapeamento que as citam.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=12cm]{images/quantidade.png}
+\caption{Gráfico com a quantidade de artigos que citam cada linguagem}
+\label{fig:grafico_linguagens}
+\end{figure}
+
+O único LLM focado em criação de testes unitários, o Pynguin, tem o foco na linguagem Python \cite{dezoito}. Apesar de os outros LLMs estudados não serem específicos para determinadas linguagens, eles também não são específicos para a criação de testes.
+
+\section{Ameaças à validade} \label{sec:ameacas}
+
+As ameaças à validade de um estudo são quaisquer fatores que possam comprometer os resultados. Elas podem ser classificadas em ameaças internas e externas. As duas são descritas nas subseções a seguir.
+
+\subsection{Ameaças internas à validade}
+
+\textit{Erros na seleção:} A possibilidade de descuidos na aplicação dos critérios de exclusão e inclusão nos estudos pode acarretar na seleção de trabalhos que não sejam relevantes para o tema.
+
+\subsection{Ameaças externas à validade}
+
+\textit{Viés de seleção:} A seleção dos estudos é um fator crítico que afeta a validade do mapeamento, visto que existem inúmeros estudos abordando testes unitários nos mais diversos contextos. A quantidade de artigos estudados pode não ser uma amostra significante para representar a população.
+
+\section{Trabalhos Futuros}
+
+Os caminhos de pesquisa após este trabalho podem incluir extensões periódicas do mapeamento, considerando que o uso de LLMs tende a crescer nos próximos anos; a criação de datasets específicos para a geração de testes unitários via LLM; investigação do uso de LLMs como ferramenta pedagógica no ensino de teste de software; e análises de risco de segurança e vazamento de dados em LLMs usados para gerar casos de teste.
+
+\section{Considerações Finais} \label{sec:consideracoes}
+
+Este trabalho teve como objetivo estudar a literatura para entender como as tecnologias atuais auxiliam na criação de casos de testes unitários em ambientes corporativos. Os LLMs são as principais ferramentas para facilitar o trabalho de desenvolvedores que precisam dividir seu tempo entre a implementação das features e a escrita dos testes.
+
+Para atingir o objetivo do trabalho, foi feito um mapeamento sistemático, utilizando uma \textit{string} de busca em cinco bases de dados e aplicando critérios de inclusão e exclusão nos resultados obtidos.
+
+Foram estabelecidas três questões de pesquisa. Os estudos selecionados foram mapeados com foco em resumo, resultados e conclusões. Por fim, foi analisado se esses estudos respondem as perguntas criadas.
+
+Os resultados do mapeamento mostraram que muitas empresas incentivam a criação de testes unitários, mas poucas possuem profissionais focados nessa tarefa. Os LLMs podem ser grandes aliados na confecção dos testes, mas são poucos que foram treinados unicamente para isso.
+
+\bibliographystyle{sbc}
+\bibliography{referencias}
+
+\end{document}

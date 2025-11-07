@@ -1,0 +1,140 @@
+\begin{thebibliography}{}
+
+\bibitem[Bhatia et~al. 2024]{vintetres}
+Bhatia, S., Gandhi, T., Kumar, D., and Jalote, P. (2024).
+\newblock Unit test generation using generative ai: A comparative performance
+  analysis of autogeneration tools.
+
+\bibitem[Bluemke and Malanowska 2021]{vinteum}
+Bluemke, I. and Malanowska, A. (2021).
+\newblock Software testing effort estimation and related problems: A systematic
+  literature review.
+\newblock 54(3).
+
+\bibitem[Dakhel et~al. 2024]{nove}
+Dakhel, A.~M., Nikanjam, A., Majdinasab, V., Khomh, F., and Desmarais, M.~C.
+  (2024).
+\newblock Effective test generation using pre-trained large language models and
+  mutation testing.
+\newblock 171(C).
+
+\bibitem[Elhayany and Meinel 2025]{dez}
+Elhayany, M. and Meinel, C. (2025).
+\newblock Empowering educators: Towards a gpt-based approach to automate unit
+  test generation.
+\newblock pages 1--9.
+
+\bibitem[Garlapati et~al. 2024]{dois}
+Garlapati, A., Sai, S., Parmesh, D.~M., and Savitha, J.~S. (2024).
+\newblock Ai-powered multi-agent framework for automated unit test case
+  generation: Enhancing software quality through llm’s.
+
+\bibitem[Godage et~al. 2025]{doze}
+Godage, T., Nimishan, S., Vasanthapriyan, S., Palanisamy, V., Joseph, C., and
+  Thuseethan, S. (2025).
+\newblock Evaluating the effectiveness of large language models in automated
+  unit test generation.
+\newblock pages 1--6.
+\newblock Publisher Copyright: {\textcopyright} 2025 IEEE.; 5th International
+  Conference on Advanced Research in Computing, ICARC 2025 ; Conference date:
+  19-02-2025 Through 20-02-2025.
+
+\bibitem[Gruber et~al. 2024]{oito}
+Gruber, M., Roslan, M.~F., Parry, O., Scharnbök, F., McMinn, P., and Fraser,
+  G. (2024).
+\newblock Do automatic test generation tools generate flaky tests?
+
+\bibitem[Hu et~al. 2024]{quinze}
+Hu, X., Liu, Z., Xia, X., Liu, Z., Xu, T., and Yang, X. (2024).
+\newblock Identify and update test cases when production code changes: A
+  transformer-based approach.
+
+\bibitem[Kim et~al. 2025]{dezesseis}
+Kim, M., Sinha, S., and Orso, A. (2025).
+\newblock Llamaresttest: Effective rest api testing with small language models.
+\newblock 2(FSE).
+
+\bibitem[Kitchenham et~al. 2008]{barbara}
+Kitchenham, B., Turner, M., Brereton, P., and Budgen, D. (2008).
+\newblock Using mapping studies in software engineering.
+\newblock {\em Proceedings of PPIG 2008}, 2.
+
+\bibitem[Lukasczyk and Fraser 2022]{dezoito}
+Lukasczyk, S. and Fraser, G. (2022).
+\newblock Pynguin: automated unit test generation for python.
+
+\bibitem[Mezzaro et~al. 2024]{tres}
+Mezzaro, S., Gambi, A., and Fraser, G. (2024).
+\newblock An empirical study on how large language models impact software
+  testing learning.
+
+\bibitem[Nan et~al. 2025]{vintedois}
+Nan, Z., Guo, Z., Liu, K., and Xia, X. (2025).
+\newblock Test intention guided llm-based unit test generation.
+
+\bibitem[Nettur et~al. 2024]{sete}
+Nettur, S., Karpurapu, S., Nettur, U., and Gajja, L. (2024).
+\newblock Cypress copilot: Development of an ai assistant for boosting
+  productivity and transforming web application testing.
+\newblock {\em IEEE Access}, PP:1--1.
+
+\bibitem[Neves et~al. 2024]{teste2}
+Neves, L., Campos, O., Santos, R., Santos, I., Magalhaes, C., and
+  de~Souza~Santos, R. (2024).
+\newblock Elevating software quality in agile environments: The role of testing
+  professionals in unit testing.
+
+\bibitem[Ouedraogo et~al. 2024]{dezessete}
+Ouedraogo, W.~C., Kabore, K., Tian, H., Song, Y., Koyuncu, A., Klein, J., Lo,
+  D., and Bissyande, T.~F. (2024).
+\newblock Llms and prompting for unit test generation: A large-scale
+  evaluation.
+
+\bibitem[Ryan et~al. 2024]{seis}
+Ryan, G., Jain, S., Shang, M., Wang, S., Ma, X., Ramanathan, M.~K., and Ray, B.
+  (2024).
+\newblock Code-aware prompting: A study of coverage guided test generation in
+  regression setting using llm.
+\newblock {\em CoRR}, abs/2402.00097.
+
+\bibitem[Shang et~al. 2025]{um}
+Shang, Y., Zhang, Q., Fang, C., Gu, S., Zhou, J., and Chen, Z. (2025).
+\newblock A large-scale empirical study on fine-tuning large language models
+  for unit testing.
+\newblock {\em arXiv preprint arXiv:2412.16620}.
+
+\bibitem[Steenhoek et~al. 2025]{vinte}
+Steenhoek, B., Tufano, M., Sundaresan, N., and Svyatkovskiy, A. (2025).
+\newblock Reinforcement learning from automatic feedback for high-quality unit
+  test generation.
+\newblock {\em ArXiv}, abs/2412.14308.
+
+\bibitem[Wang et~al. 2025]{quatro}
+Wang, S., Yu, Y., Feldt, R., and Parthasarathy, D. (2025).
+\newblock Automating a complete software test process using llms: An automotive
+  case study.
+
+\bibitem[Wang et~al. 2024]{catorze}
+Wang, Z., Liu, K., Li, G., and Jin, Z. (2024).
+\newblock Hits: High-coverage llm-based unit test generation via method
+  slicing.
+
+\bibitem[Watson et~al. 2020]{teste1}
+Watson, C., Tufano, M., Moran, K., Bavota, G., and Poshyvanyk, D. (2020).
+\newblock On learning meaningful assert statements for unit test cases.
+\newblock In {\em 2020 IEEE/ACM 42nd International Conference on Software
+  Engineering (ICSE)}, pages 1398--1409.
+
+\bibitem[Wynn-Williams et~al. 2025]{cinco}
+Wynn-Williams, S., Tyrrell, R., Pantelic, V., Lawford, M., Menghi, C., Nalla,
+  P., and Artail, H. (2025).
+\newblock Can generative ai produce test cases? an experience from the
+  automotive domain.
+\newblock page 456–467.
+
+\bibitem[Yuan et~al. 2024]{onze}
+Yuan, Z., Liu, M., Ding, S., Wang, K., Chen, Y., Peng, X., and Lou, Y. (2024).
+\newblock Evaluating and improving chatgpt for unit test generation.
+\newblock {\em Proc. ACM Softw. Eng.}, 1(FSE).
+
+\end{thebibliography}
